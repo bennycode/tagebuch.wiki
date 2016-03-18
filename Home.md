@@ -18,3 +18,11 @@
     "bootstrap":  "git@github.com:twbs/bootstrap.git#v3.3.5"
   }
 ```
+
+**Download videos from Facebook**
+
+- https://www.facebook.com/fittaste/videos/1662221884039733/
+
+**Share photos from WhatsApp**
+
+**Find T-Poeple with Google Image Search**
