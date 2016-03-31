@@ -27,3 +27,7 @@
 **Share photos from WhatsApp**
 
 **Find T-Poeple with Google Image Search**
+
+**Make screenshots with Firefox**
+
+- https://github.com/wearezeta/mars/pull/1510
